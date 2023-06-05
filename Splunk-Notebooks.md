@@ -1,6 +1,4 @@
-* Authoring SPL Notes
-* Executing SPL Notes as search jobs with a local or remote Splunk deployment via the Splunk REST API
-* Viewing job results within the Splunk Notebook including a number of different visualizations
+Splunk Notebooks provide the ability to author SPL Notes, execute SPL Notes as search jobs, and view results.
 
 ![SPL Notes](https://github.com/fantavlik/vscode-extension-splunk/assets/4960530/29bc1525-6ee7-464f-8a81-3a56768e74f3)
 
