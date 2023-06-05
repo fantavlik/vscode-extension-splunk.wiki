@@ -16,4 +16,7 @@ SPL2™ notebooks are recognized using either of these filename conventions:
 * Any file with the `.spl2nb` extension
 * A filename matching `modules.json`
 
-**Coming soon**: full SPL2™ language support including autocomplete, hover, code suggestions, and more!
+**Coming soon**: full SPL2™ 
+language support including autocomplete, hover, code suggestions, and more!
+
+![SPL2 Notes](https://github.com/fantavlik/vscode-extension-splunk/assets/4960530/25eaf9c1-5722-4cc2-8b8c-6791a274914a)
