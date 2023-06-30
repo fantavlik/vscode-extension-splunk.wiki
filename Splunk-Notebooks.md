@@ -39,20 +39,20 @@ SPL2™ notebooks are recognized using either of these filename conventions:
 
 <img width="411" alt="image" src="https://github.com/fantavlik/vscode-extension-splunk/assets/4960530/2727e529-60db-4c67-b824-baaf4442a86e">
 
-### Open SPL2 compatible file
-The SPL2 features of the VSCode Extension are activated when either of the following file types are opened within VSCode: any modules.json file or any file with the .spl2nb extension.
+### Open SPL2™ compatible file
+The SPL2™ features of the VSCode Extension are activated when either of the following file types are opened within VSCode: any modules.json file or any file with the .spl2nb extension.
 1. Open a blank file in VSCode matching modules.json or *.spl2nb
-2. You should see a Notebook style editor similar to below, click + Code to add an SPL2 Code Cell:
+2. You should see a Notebook style editor similar to below, click + Code to add an SPL2™ Code Cell:
 
 <img width="682" alt="image" src="https://github.com/fantavlik/vscode-extension-splunk/assets/4960530/9e6fe9cf-df2e-4bc0-91ba-bb778ba0873b">
 
 
-3. Enter your SPL2 statements. The SPL2 language server provides autocomplete, code actions (suggesting conversions from SPL1 -> SPL2 for example), hover documentation of certain commands, and syntax error highlighting. Note: only the last statement will be executed ($q2 in the example below) 
+3. Enter your SPL2™ statements. The SPL2™ language server provides autocomplete, code actions (suggesting conversions from SPL1 -> SPL2™ for example), hover documentation of certain commands, and syntax error highlighting. Note: only the last statement will be executed ($q2 in the example below) 
 
 <img width="681" alt="image" src="https://github.com/fantavlik/vscode-extension-splunk/assets/4960530/807dbbc5-a246-4607-a52f-32331814eaac">
 
 
-4. To run the SPL2 cell click the play button "Execute Cell", this will send a request to the /spl2-module-dispatch endpoint on your deployment and you can see a search id created (1688147011.543 in the example below): **NOTE**: you may need to widen your VSCode window to see the Job ID
+4. To run the SPL2™ cell click the play button "Execute Cell", this will send a request to the /spl2-module-dispatch endpoint on your deployment and you can see a search id created (1688147011.543 in the example below): **NOTE**: you may need to widen your VSCode window to see the Job ID
 
 
 <img width="682" alt="image" src="https://github.com/fantavlik/vscode-extension-splunk/assets/4960530/dfe27884-5804-4a98-9fa6-103ba182bdcf">
@@ -63,7 +63,7 @@ The SPL2 features of the VSCode Extension are activated when either of the follo
 <img width="680" alt="image" src="https://github.com/fantavlik/vscode-extension-splunk/assets/4960530/73a9886e-c0f6-469a-9d5c-475092c87139">
 
 
-6. Pressing the **Execute Cell** button (or Ctrl + Enter) will run your SPL2 module for the given cell against the /services/search/spl2-module-dispatch endpoint using the Splunk > Commands: Splunk Rest Url and Splunk > Commands: Token that you set up in [Setup Extension for SPL2™ Deployment](#setup-extension-for-spl2-deployment) above.
+6. Pressing the **Execute Cell** button (or Ctrl + Enter) will run your SPL2™ module for the given cell against the /services/search/spl2-module-dispatch endpoint using the Splunk > Commands: Splunk Rest Url and Splunk > Commands: Token that you set up in [Setup Extension for SPL2™ Deployment](#setup-extension-for-spl2-deployment) above.
 
 7. You can also configure the earliest and latest time window to run the search against by clicking the icons to the lower right of the cell. Valid values include relative times such as `@d`, `-24h`, `-2d@d+2h`, `now` and also Epoch seconds such as `1687909025`:
 
